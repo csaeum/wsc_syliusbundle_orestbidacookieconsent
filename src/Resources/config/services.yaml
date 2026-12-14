@@ -1,0 +1,19 @@
+services:
+    _defaults:
+        autowire: false
+        autoconfigure: false
+        public: false
+
+    WSC\SyliusOrestbidaCookieConsentBundle\Banner\BannerConfig:
+        arguments:
+            $settings: '%wsc_sylius_orestbida_cookie_consent.settings%'
+            $translator: '@translator'
+
+    WSC\SyliusOrestbidaCookieConsentBundle\Twig\BannerExtension:
+        arguments:
+            $config: '@WSC\SyliusOrestbidaCookieConsentBundle\Banner\BannerConfig'
+            $requestStack: '@request_stack'
+            $translator: '@translator'
+            $assetDirectory: '%kernel.project_dir%/public/bundles/wscsyliusorestbidacookieconsent'
+        tags:
+            - { name: twig.extension }

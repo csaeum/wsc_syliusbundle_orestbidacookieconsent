@@ -1,0 +1,25 @@
+consent:
+    title: We use cookies
+    description: We use cookies to run the shop and, with your consent, to measure usage and to show ads. You can change your choice at any time.
+    accept_all: Accept all
+    accept_necessary: Necessary only
+    show_preferences: Settings
+preferences:
+    title: Cookie settings
+    intro: Here you decide which cookies we may set.
+    save: Save selection
+    close: Close
+category:
+    necessary:
+        title: Necessary
+        description: These cookies keep the shop running (cart, login, your cookie choice). They cannot be turned off.
+    analytics:
+        title: Statistics
+        description: Helps us understand how the shop is used (page views, cart, orders). walkerOS is loaded for this.
+    marketing:
+        title: Marketing
+        description: Allows visits and purchases to be attributed to ad channels (for example Meta, Pinterest).
+link:
+    privacy: Privacy policy
+    imprint: Imprint
+    settings: Cookie settings

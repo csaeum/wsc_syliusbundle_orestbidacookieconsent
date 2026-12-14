@@ -1,0 +1,25 @@
+consent:
+    title: Wir verwenden Cookies
+    description: Wir nutzen Cookies, um den Shop zu betreiben und, wenn Sie zustimmen, um die Nutzung zu messen und Werbung auszuspielen. Ihre Auswahl können Sie jederzeit ändern.
+    accept_all: Alle akzeptieren
+    accept_necessary: Nur notwendige
+    show_preferences: Einstellungen
+preferences:
+    title: Cookie-Einstellungen
+    intro: Hier legen Sie fest, welche Cookies wir setzen dürfen.
+    save: Auswahl speichern
+    close: Schließen
+category:
+    necessary:
+        title: Notwendig
+        description: Diese Cookies halten den Shop am Laufen (Warenkorb, Anmeldung, Ihre Cookie-Auswahl). Sie lassen sich nicht abschalten.
+    analytics:
+        title: Statistik
+        description: Hilft uns zu verstehen, wie der Shop genutzt wird (Seitenaufrufe, Warenkorb, Bestellungen). Dafür wird walkerOS geladen.
+    marketing:
+        title: Marketing
+        description: Erlaubt es, Besuche und Käufe Werbekanälen zuzuordnen (zum Beispiel Meta, Pinterest).
+link:
+    privacy: Datenschutz
+    imprint: Impressum
+    settings: Cookie-Einstellungen
