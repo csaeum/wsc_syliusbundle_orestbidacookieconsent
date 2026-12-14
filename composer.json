@@ -14,7 +14,7 @@
     "require": {
         "php": ">=8.4",
         "sylius/sylius": "^2.0",
-        "symfony/translation": "^7.0"
+        "symfony/translation": "^8.2"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.75",
